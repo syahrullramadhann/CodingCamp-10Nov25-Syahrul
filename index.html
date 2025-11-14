@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Todo List</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="todo-container" role="main" aria-label="Simple To-Do List Application">
+  <h2>Todo List</h2>
+
+  <!-- Form to add -->
+  <form class="todo-form" onsubmit="return false" aria-label="Add new todo form">
+    <input type="text" id="todo-input" placeholder="Add a todo..." aria-label="Todo description" autocomplete="off" />
+    <input type="date" id="date-input" aria-label="Choose due date" />
+    <button type="button" class="add-btn" aria-label="Add todo">+</button>
+  </form>
+
+  <div class="controls">
+    <button type="button" class="filter-btn" aria-label="Filter todos by status">FILTER</button>
+    <button type="button" class="delete-all-btn" aria-label="Delete all todos">DELETE ALL</button>
+  </div>
+
+  <!-- Table for task list -->
+  <table aria-live="polite" aria-label="Task list">
+    <thead>
+      <tr>
+        <th>Task</th>
+        <th>Due Date</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="task-list">
+      <tr><td colspan="4" class="no-tasks">No task found</td></tr>
+      
+    </tbody>
+  </table>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
